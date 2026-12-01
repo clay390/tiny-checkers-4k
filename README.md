@@ -1,8 +1,8 @@
 # tiny-checkers-4k
 
-[![make.fun · tiny-checkers-01](https://make.fun/badge/tiny-checkers-01.svg)](https://make.fun/bounty/tiny-checkers-01?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01)
-[![rank](https://make.fun/badge/tiny-checkers-01/clay390/tiny-checkers-4k/rank.svg)](https://make.fun/bounty/tiny-checkers-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01)
-[![reward](https://make.fun/badge/tiny-checkers-01/clay390/tiny-checkers-4k/reward.svg)](https://make.fun/bounty/tiny-checkers-01?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/clay390/tiny-checkers-4k/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/clay390/tiny-checkers-4k/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 A 4 KB Python checkers engine for make.fun's tiny-checkers-01 bounty:
 bitboard alpha-beta with quiescence under a fixed node budget. `main.py`
